@@ -16,4 +16,4 @@ Xem laị: https://www.douyin.com/user/MS4wLjABAAAAnejCQLYbUHtnnYtwM3wJM-ny77Z7S
 
 Tập 1 | Thanh xuân không thể lặp lại, nhưng bạn có thể nhớ lại, liệu trong tim bạn có còn "người ấy": https://www.douyin.com/video/7256668480324291900
 
-Tam: https://www.douyin.com/video/7254091630993558821
+Tam: https://www.douyin.com/video/7254091630993558821  https://www.douyin.com/video/7248988356640623930

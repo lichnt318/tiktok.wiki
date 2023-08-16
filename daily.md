@@ -3,6 +3,10 @@ em gái nuôi: https://www.douyin.com/video/7233002295296789817
 ông chú: https://www.douyin.com/video/7246707754709077307
 đại hải: https://www.douyin.com/video/7220241378905689405
 đại hải phần 2: https://www.douyin.com/video/7261422552810065207
+Tập 1 | Tập đầu tiên của "Đứa bé đáng yêu có không gian", tái sinh thập niên 1970: https://www.douyin.com/video/7255973600484724009
+Tập 1 | "Zai Zai 4 tuổi rưỡi, 5 chú cháu tranh giành" Tập 1 Bà ơi đừng đánh cháu nữa, cho cháu ăn được không?: https://www.douyin.com/video/7242918736015920395
+Tập 1 | Tập đầu tiên của "Đệ nhất phúc vương đời Đường", đá bay lão già ngay từ đầu: https://www.douyin.com/video/7231555777578700070
+Tập 1 | Đứa con thứ sáu trước mặt tôi đã du hành đến triều đại nhà Đường và thừa kế một nhà hàng: https://www.douyin.com/video/7219651077505895691
 tra thu vợ: https://www.douyin.com/video/7260806916748643640
 ong chu 1: https://www.douyin.com/video/7261639554883505469
 Đường tam tạng đạo tặc: https://www.douyin.com/video/7235250108676214056

@@ -28,3 +28,4 @@ cô Cô Pengci,: https://www.douyin.com/video/7156727355128532265
 cậu bé nhà nghèo:  https://www.douyin.com/video/7232151688038206776
 Tập 1 | Cô con gái được hai gia đình nuôi nấng suốt bốn năm lại phát hiện không phải con ruột của mình:https://www.douyin.com/video/7244468965727014184
 cô gái đáng thưo: https://www.douyin.com/video/7263160203162520867
+cô bé thiên tài: https://www.douyin.com/video/7230730639450901820

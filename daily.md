@@ -1,5 +1,6 @@
 Tái sinh: https://www.douyin.com/video/7275694660528426251
 tái sinh 1: https://v.douyin.com/iekBhvwq/
+Chàng trai tái sinh phát sóng trực tiếp bài hát từ kiếp trước: https://www.douyin.com/video/7245719911589350712
 Ngày tôi đi công tác về bị vợ và khách hàng lấy hết tiền của tôi: https://www.douyin.com/video/7271596311613295928
 Vào ngày sinh nhật của tôi, vợ tôi đã nhảy từ tầng 30: https://www.douyin.com/video/7248126539441671424
 em gái nuôi: https://www.douyin.com/video/7233002295296789817

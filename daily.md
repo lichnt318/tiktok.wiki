@@ -2,6 +2,7 @@ Tái sinh: https://www.douyin.com/video/7275694660528426251
 tái sinh 1: https://v.douyin.com/iekBhvwq/
 tiểu thất: https://www.douyin.com/user/MS4wLjABAAAA_8bdvA2h62nHKG-tAPybZ4ImUHudN_VkYyY3GkNYzO4
 tai sinh lụt lội: https://www.douyin.com/video/7263051241738063164
+Chàng trai tái sinh phát sóng trực tiếp bài hát từ kiếp trước: https://www.douyin.com/video/7245719911589350712
 Trí tuệ nhân tạo siêu phàm: https://www.douyin.com/video/7279470000245706041
 chàng béo may mắn: https://www.douyin.com/video/7276123158715927819
 Những tên côn đồ thời tiền sử du hành khắp thế giới: https://www.douyin.com/video/7276790659007270201
@@ -11,7 +12,7 @@ tay du kí bựa: https://www.douyin.com/video/7273066686419389755
 Phù thủy tổ tiên này hơi liều lĩnh: https://www.douyin.com/video/7255437936542502207
 Du hành vào thế giới của bộ phim "All or Nothing": https://www.douyin.com/video/7273674546455121210
 Tôi và chị du hành xuyên thời gian về thời hiện đại:https://www.douyin.com/video/7243197551149583677
-Chàng trai tái sinh phát sóng trực tiếp bài hát từ kiếp trước: https://www.douyin.com/video/7245719911589350712
+
 Ngày tôi đi công tác về bị vợ và khách hàng lấy hết tiền của tôi: https://www.douyin.com/video/7271596311613295928
 Vào ngày sinh nhật của tôi, vợ tôi đã nhảy từ tầng 30: https://www.douyin.com/video/7248126539441671424
 em gái nuôi: https://www.douyin.com/video/7233002295296789817

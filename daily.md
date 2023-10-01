@@ -2,7 +2,7 @@ Tái sinh: https://www.douyin.com/video/7275694660528426251
 tái sinh 1: https://v.douyin.com/iekBhvwq/
 tiểu thất: https://www.douyin.com/user/MS4wLjABAAAA_8bdvA2h62nHKG-tAPybZ4ImUHudN_VkYyY3GkNYzO4
 tai sinh lụt lội: https://www.douyin.com/video/7263051241738063164
-Chàng trai tái sinh phát sóng trực tiếp bài hát từ kiếp trước: https://www.douyin.com/video/7245719911589350712
+dịch bênh hành hoành: https://www.douyin.com/video/7283098049730120997
 Trí tuệ nhân tạo siêu phàm: https://www.douyin.com/video/7279470000245706041
 chàng béo may mắn: https://www.douyin.com/video/7276123158715927819
 Những tên côn đồ thời tiền sử du hành khắp thế giới: https://www.douyin.com/video/7276790659007270201

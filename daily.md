@@ -3,15 +3,12 @@ tái sinh 1: https://v.douyin.com/iekBhvwq/
 tiểu thất: https://www.douyin.com/user/MS4wLjABAAAA_8bdvA2h62nHKG-tAPybZ4ImUHudN_VkYyY3GkNYzO4
 tai sinh lụt lội: https://www.douyin.com/video/7263051241738063164
 dịch bênh hành hoành: https://www.douyin.com/video/7283098049730120997
-Giấc mơ trở lại thời tam quốc: https://www.douyin.com/video/7245278959502380300
+Tôi có 8 người chị gái: https://www.douyin.com/user/MS4wLjABAAAAxExNeyMCLpHor2XeAh_H3rlo0lOweoBoJbSm53Dq_3-Ga6dnlMv9o4RvGJjgrz81?relation=0&vid=7285657651378179364
 Chiếc chậu của ông nội: https://www.douyin.com/video/7283328897498795303
 https://www.douyin.com/user/MS4wLjABAAAASAxAn4cy6RsMnrzBaBtnJwjLv21iM00gy6VqhVuAQdzbyLFi44ef2jGrGI7itQsN
 Tập 1 | Vào ngày sinh nhật của tôi, vợ tôi đã nhảy từ tầng 30 xuống với con gái tôi trên tay: https://www.douyin.com/video/7248126539441671424
 Thần hộ mệnh Long xuân : https://www.douyin.com/video/7269704101720640803
 hệ thống: https://www.douyin.com/user/MS4wLjABAAAAYtLw-N14UetXicZVl0Pb-lJU2DhpkL4wX3TraCwoMse6ifRZZtnBOV5gaVQMyvjy
-hệ thống nấu ăn https://www.douyin.com/video/7268974895759904061
-Phù thủy tổ tiên này hơi liều lĩnh: https://www.douyin.com/video/7255437936542502207
-Du hành vào thế giới của bộ phim "All or Nothing": https://www.douyin.com/video/7273674546455121210
 Tôi và chị du hành xuyên thời gian về thời hiện đại:https://www.douyin.com/video/7243197551149583677
 
 Ngày tôi đi công tác về bị vợ và khách hàng lấy hết tiền của tôi: https://www.douyin.com/video/7271596311613295928

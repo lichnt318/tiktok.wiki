@@ -15,7 +15,11 @@ https://www.douyin.com/user/MS4wLjABAAAASAxAn4cy6RsMnrzBaBtnJwjLv21iM00gy6VqhVuA
 
 Phá vỡ hôn ước: https://www.douyin.com/user/MS4wLjABAAAAePKRDUGRsmHP5cCjPgk_JYI7UHw-I0wlkKE3n0bkRJh43wjgeqXqScmSY61xqEXy?relation=0&vid=7284469498697010451
 
+Chưởng môn Bắt đầu với Chưởng môn Chư Thần của Chư Thiên Giáo Thanh Vân: https://www.douyin.com/video/7243996981893352741
+
+
 Tập 1 | Vào ngày sinh nhật của tôi, vợ tôi đã nhảy từ tầng 30 xuống với con gái tôi trên tay: https://www.douyin.com/video/7248126539441671424
+https://www.douyin.com/user/MS4wLjABAAAARKe4xL4ymxDd18ulDi84eUcSQmLH0XLtPcML8VUMQbw
 
 Thần hộ mệnh Long xuân : https://www.douyin.com/video/7269704101720640803
 

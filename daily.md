@@ -13,6 +13,8 @@ Tôi có 8 người chị gái: https://www.douyin.com/user/MS4wLjABAAAAxExNeyMC
 Chiếc chậu của ông nội: https://www.douyin.com/video/7283328897498795303
 https://www.douyin.com/user/MS4wLjABAAAASAxAn4cy6RsMnrzBaBtnJwjLv21iM00gy6VqhVuAQdzbyLFi44ef2jGrGI7itQsN
 
+Phá vỡ hôn ước: https://www.douyin.com/user/MS4wLjABAAAAePKRDUGRsmHP5cCjPgk_JYI7UHw-I0wlkKE3n0bkRJh43wjgeqXqScmSY61xqEXy?relation=0&vid=7284469498697010451
+
 Tập 1 | Vào ngày sinh nhật của tôi, vợ tôi đã nhảy từ tầng 30 xuống với con gái tôi trên tay: https://www.douyin.com/video/7248126539441671424
 
 Thần hộ mệnh Long xuân : https://www.douyin.com/video/7269704101720640803

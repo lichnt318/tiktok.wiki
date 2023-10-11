@@ -8,7 +8,7 @@ tai sinh lụt lội: https://www.douyin.com/video/7263051241738063164
 
 dịch bênh hành hoành: https://www.douyin.com/video/7283098049730120997
 
-Tôi có 8 người chị gái: https://www.douyin.com/user/MS4wLjABAAAAxExNeyMCLpHor2XeAh_H3rlo0lOweoBoJbSm53Dq_3-Ga6dnlMv9o4RvGJjgrz81?relation=0&vid=7285657651378179364
+Bát lộ ngốc nghếch: https://www.douyin.com/video/7287864155967606072
 
 Chiếc chậu của ông nội: https://www.douyin.com/video/7283328897498795303
 https://www.douyin.com/user/MS4wLjABAAAASAxAn4cy6RsMnrzBaBtnJwjLv21iM00gy6VqhVuAQdzbyLFi44ef2jGrGI7itQsN

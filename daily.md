@@ -10,6 +10,8 @@ dịch bênh hành hoành: https://www.douyin.com/video/7283098049730120997
 
 Bát lộ ngốc nghếch: https://www.douyin.com/video/7287864155967606072
 
+Tập 1: Tập đầu tiên du lịch một mình ở Syria: https://www.douyin.com/video/7276974690093010187
+
 Chiếc chậu của ông nội: https://www.douyin.com/video/7283328897498795303
 https://www.douyin.com/user/MS4wLjABAAAASAxAn4cy6RsMnrzBaBtnJwjLv21iM00gy6VqhVuAQdzbyLFi44ef2jGrGI7itQsN
 
